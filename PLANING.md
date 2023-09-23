@@ -1,0 +1,8 @@
+02/09/2023 
+
+ * Se leyeron las historias de usuario y se decidieron cuales se trabajarían este sprint.
+ * Se asignaron tareas para el frontend. 
+ * Se comenzó con el diseño del sitio.
+ * Se estableció la fecha a terminar las tareas.
+ * Se fijó fecha para próxima meet.
+
