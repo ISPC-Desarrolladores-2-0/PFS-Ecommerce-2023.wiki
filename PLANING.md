@@ -4,5 +4,7 @@
  * Se asignaron tareas para el frontend. 
  * Se comenzó con el diseño del sitio.
  * Se estableció la fecha a terminar las tareas.
+ * Se organiza la manera de trabajar con las ramas.
  * Se fijó fecha para próxima meet.
+ 
 
